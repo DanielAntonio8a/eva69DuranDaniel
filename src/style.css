@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: .5rem;
+}
+
+.listado {
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #aaa;
+    padding: .4rem;
+    text-align: left;
+}
+
+.advertencia {
+    border: 2px solid orange;
+}

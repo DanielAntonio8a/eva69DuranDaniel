@@ -1,16 +1,31 @@
-# React + Vite
+# Pedidos de distribuidora
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+App web para registrar pedidos y consultar los listados, ocupando React, y Express para la API guardando los pedidos en el SQLite
 
-Currently, two official plugins are available:
+## 1. Descargar el proyecto
+```sh
+git clone https://github.com/DanielAntonio8a/eva69DuranDaniel.git
+cd eva69DuranDaniel
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 2. Instalar las dependencias y ejecutar
 
-## React Compiler
+Desde la carpeta que contiene `package.json`, instalar las dependencias la primera vez.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm ci
+```
 
-## Expanding the Oxlint configuration
+Iniciar la aplicación con este comando. Arranca la interfaz y la API de pedidos juntas.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```sh
+npm run dev
+```
+
+Abre en el navegador la dirección que aparece junto a **Local** en la terminal. Normalmente es `http://localhost:5173`. Si ese puerto está ocupado, Vite mostrará otro. Mantén la terminal abierta mientras usas la aplicación.
+
+## 3. Comprobar el funcionamiento
+
+En **Registro de pedidos**, ingresa un código nuevo como `PED-123`, completa los demás campos y pulsa **Registrar pedido**. El pedido aparecerá en **Pedidos registrados** y seguirá allí al recargar la página. Los datos se guardan en `data/pedidos.sqlite`.
+
+Para detener el programa, presiona **Ctrl+C** en la terminal. Para volver a abrirlo, ejecuta `npm run dev` desde la misma carpeta.

@@ -50,7 +50,7 @@ export function registrar(datos, repo) {
     total = 0;
   }
 
-  // Compensa pequeños errores decimales antes de redondear a centavos.
+// Redondeo de los numeros
   const centavos = Math.round((total + Number.EPSILON * total) * 100);
   total = centavos / 100;
   if (!Number.isFinite(total)) {
