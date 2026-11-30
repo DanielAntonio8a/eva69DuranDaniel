@@ -29,3 +29,7 @@ Abre en el navegador la dirección que aparece junto a **Local** en la terminal.
 En **Registro de pedidos**, ingresa un código nuevo como `PED-123`, completa los demás campos y pulsa **Registrar pedido**. El pedido aparecerá en **Pedidos registrados** y seguirá allí al recargar la página. Los datos se guardan en `data/pedidos.sqlite`.
 
 Para detener el programa, presiona **Ctrl+C** en la terminal. Para volver a abrirlo, ejecuta `npm run dev` desde la misma carpeta.
+
+
+## 4. RESULTADOS
+![Descripción](src/assets/resultado.png)
